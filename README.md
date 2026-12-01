@@ -1,5 +1,13 @@
 # SFG Beer Works - RESTful Brewery Service
 
+[![Maven Build](https://github.com/dboeckli/kbe-rest-brewery/actions/workflows/maven-build.yml/badge.svg)](https://github.com/dboeckli/kbe-rest-brewery/actions/workflows/maven-build.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![Quality Gate Status](https://sonarcloud.io/api/project_badges/measure?project=dboeckli_kbe-rest-brewery&metric=alert_status)](https://sonarcloud.io/summary/new_code?id=dboeckli_kbe-rest-brewery)
+[![Coverage](https://sonarcloud.io/api/project_badges/measure?project=dboeckli_kbe-rest-brewery&metric=coverage)](https://sonarcloud.io/summary/new_code?id=dboeckli_kbe-rest-brewery)
+[![Maintainability Rating](https://sonarcloud.io/api/project_badges/measure?project=dboeckli_kbe-rest-brewery&metric=sqale_rating)](https://sonarcloud.io/summary/new_code?id=dboeckli_kbe-rest-brewery)
+[![Reliability Rating](https://sonarcloud.io/api/project_badges/measure?project=dboeckli_kbe-rest-brewery&metric=reliability_rating)](https://sonarcloud.io/summary/new_code?id=dboeckli_kbe-rest-brewery)
+[![Security Rating](https://sonarcloud.io/api/project_badges/measure?project=dboeckli_kbe-rest-brewery&metric=security_rating)](https://sonarcloud.io/summary/new_code?id=dboeckli_kbe-rest-brewery)
+
 This project is to support learning about Restful APIs.
 
 You can access the API documentation [here](https://sfg-beer-works.github.io/brewery-api/#tag/Beer-Service)
@@ -42,7 +50,7 @@ repo, starts the agent, and connects the IntelliJ MCP server.
 Allow the kit source (GitHub without cloning):
 
 ```powershell
-sbx settings set kit.allowedSources --% "[\"docker.io/\",\"codeberg.org/dboeckli/\"]"
+sbx settings set kit.allowedSources --% "[\"docker.io/\",\"github.com/dboeckli/\",\"codeberg.org/dboeckli/\"]"
 ```
 
 Start a new sandbox:
@@ -237,3 +245,7 @@ kubectl run busybox-test --rm -it --image=busybox:1.36 --namespace=kbe-rest-brew
 
 You can use the actuator rest call to verify via port 30080
 
+## Credits
+
+Many thanks to **John Thompson** ([@springframeworkguru](https://github.com/springframeworkguru), [springframework.guru](https://springframework.guru))
+for his excellent Spring Framework / Spring Boot courses on Udemy.
